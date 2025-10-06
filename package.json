@@ -1,0 +1,22 @@
+{
+  "name": "v9automationrepo",
+  "version": "1.0.0",
+  "description": "TRAINING REPOSITORY FOR QA V9",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qafranklin/V9AUTOMATIONREPO.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/qafranklin/V9AUTOMATIONREPO/issues"
+  },
+  "homepage": "https://github.com/qafranklin/V9AUTOMATIONREPO#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.55.1",
+    "@types/node": "^24.6.2"
+  }
+}
